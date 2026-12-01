@@ -1,0 +1,701 @@
+student_id,day_index,date,pss10_baseline,ipanas_pa_baseline,ipanas_na_baseline,psqi_baseline,sleep_hours,sleep_quality,energy,focus,anxiety,pattern_label
+sim_student_001,1,2026-11-18,10,21,10,3,4,5,3,3,2,Stable
+sim_student_001,2,2026-11-19,10,21,10,3,4,4,3,3,3,Stable
+sim_student_001,3,2026-11-20,10,21,10,3,4,5,4,4,3,Stable
+sim_student_001,4,2026-11-21,10,21,10,3,3,5,4,3,3,Stable
+sim_student_001,5,2026-11-22,10,21,10,3,5,4,4,4,3,Stable
+sim_student_001,6,2026-11-23,10,21,10,3,4,4,4,3,4,Stable
+sim_student_001,7,2026-11-24,10,21,10,3,4,4,4,3,4,Stable
+sim_student_001,8,2026-11-25,10,21,10,3,4,4,4,3,3,Stable
+sim_student_001,9,2026-11-26,10,21,10,3,4,4,4,4,3,Stable
+sim_student_001,10,2026-11-27,10,21,10,3,4,4,4,4,3,Stable
+sim_student_001,11,2026-11-28,10,21,10,3,3,4,4,3,3,Stable
+sim_student_001,12,2026-11-29,10,21,10,3,5,4,4,3,2,Stable
+sim_student_001,13,2026-11-30,10,21,10,3,4,4,4,3,3,Stable
+sim_student_001,14,2026-12-01,10,21,10,3,4,5,4,3,2,Stable
+sim_student_002,1,2026-11-18,27,12,18,9,2,3,2,1,5,Under-slept + Anxious
+sim_student_002,2,2026-11-19,27,12,18,9,2,2,1,1,5,Under-slept + Anxious
+sim_student_002,3,2026-11-20,27,12,18,9,1,2,1,1,5,Under-slept + Anxious
+sim_student_002,4,2026-11-21,27,12,18,9,2,2,1,1,5,Under-slept + Anxious
+sim_student_002,5,2026-11-22,27,12,18,9,1,1,1,1,5,Under-slept + Anxious
+sim_student_002,6,2026-11-23,27,12,18,9,1,1,1,1,5,Under-slept + Anxious
+sim_student_002,7,2026-11-24,27,12,18,9,2,2,1,1,5,Under-slept + Anxious
+sim_student_002,8,2026-11-25,27,12,18,9,2,2,1,1,5,Under-slept + Anxious
+sim_student_002,9,2026-11-26,27,12,18,9,2,2,1,1,5,Under-slept + Anxious
+sim_student_002,10,2026-11-27,27,12,18,9,1,1,1,1,5,Under-slept + Anxious
+sim_student_002,11,2026-11-28,27,12,18,9,2,2,1,1,5,Under-slept + Anxious
+sim_student_002,12,2026-11-29,27,12,18,9,1,1,1,1,5,Under-slept + Anxious
+sim_student_002,13,2026-11-30,27,12,18,9,1,1,1,1,5,Under-slept + Anxious
+sim_student_002,14,2026-12-01,27,12,18,9,4,2,1,1,5,Under-slept + Anxious
+sim_student_003,1,2026-11-18,24,14,13,8,3,3,3,2,4,Exam-week Fog
+sim_student_003,2,2026-11-19,24,14,13,8,3,3,2,3,4,Exam-week Fog
+sim_student_003,3,2026-11-20,24,14,13,8,4,4,3,2,3,Exam-week Fog
+sim_student_003,4,2026-11-21,24,14,13,8,3,4,3,2,4,Exam-week Fog
+sim_student_003,5,2026-11-22,24,14,13,8,4,4,3,3,4,Exam-week Fog
+sim_student_003,6,2026-11-23,24,14,13,8,4,3,3,3,3,Exam-week Fog
+sim_student_003,7,2026-11-24,24,14,13,8,4,3,3,3,3,Exam-week Fog
+sim_student_003,8,2026-11-25,24,14,13,8,2,2,3,3,4,Exam-week Fog
+sim_student_003,9,2026-11-26,24,14,13,8,2,2,1,1,5,Exam-week Fog
+sim_student_003,10,2026-11-27,24,14,13,8,2,2,2,1,5,Exam-week Fog
+sim_student_003,11,2026-11-28,24,14,13,8,3,2,2,1,5,Exam-week Fog
+sim_student_003,12,2026-11-29,24,14,13,8,3,2,2,1,4,Exam-week Fog
+sim_student_003,13,2026-11-30,24,14,13,8,2,2,1,1,4,Exam-week Fog
+sim_student_003,14,2026-12-01,24,14,13,8,2,2,1,1,5,Exam-week Fog
+sim_student_004,1,2026-11-18,29,12,16,12,3,2,1,1,4,High Burden + Low Focus
+sim_student_004,2,2026-11-19,29,12,16,12,2,2,1,1,5,High Burden + Low Focus
+sim_student_004,3,2026-11-20,29,12,16,12,2,2,1,1,5,High Burden + Low Focus
+sim_student_004,4,2026-11-21,29,12,16,12,3,2,1,1,4,High Burden + Low Focus
+sim_student_004,5,2026-11-22,29,12,16,12,2,2,1,1,5,High Burden + Low Focus
+sim_student_004,6,2026-11-23,29,12,16,12,2,4,1,1,4,High Burden + Low Focus
+sim_student_004,7,2026-11-24,29,12,16,12,4,2,1,1,5,High Burden + Low Focus
+sim_student_004,8,2026-11-25,29,12,16,12,2,2,2,1,5,High Burden + Low Focus
+sim_student_004,9,2026-11-26,29,12,16,12,3,2,1,1,4,High Burden + Low Focus
+sim_student_004,10,2026-11-27,29,12,16,12,2,3,1,1,5,High Burden + Low Focus
+sim_student_004,11,2026-11-28,29,12,16,12,3,2,1,1,5,High Burden + Low Focus
+sim_student_004,12,2026-11-29,29,12,16,12,4,3,2,1,4,High Burden + Low Focus
+sim_student_004,13,2026-11-30,29,12,16,12,3,3,2,2,3,High Burden + Low Focus
+sim_student_004,14,2026-12-01,29,12,16,12,3,2,2,1,4,High Burden + Low Focus
+sim_student_005,1,2026-11-18,14,21,10,2,4,4,4,3,2,Stable
+sim_student_005,2,2026-11-19,14,21,10,2,4,4,4,3,2,Stable
+sim_student_005,3,2026-11-20,14,21,10,2,5,3,4,3,3,Stable
+sim_student_005,4,2026-11-21,14,21,10,2,3,4,4,4,3,Stable
+sim_student_005,5,2026-11-22,14,21,10,2,5,4,4,4,3,Stable
+sim_student_005,6,2026-11-23,14,21,10,2,4,4,3,3,3,Stable
+sim_student_005,7,2026-11-24,14,21,10,2,4,4,4,4,3,Stable
+sim_student_005,8,2026-11-25,14,21,10,2,4,3,4,3,2,Stable
+sim_student_005,9,2026-11-26,14,21,10,2,5,4,3,3,2,Stable
+sim_student_005,10,2026-11-27,14,21,10,2,3,4,4,3,3,Stable
+sim_student_005,11,2026-11-28,14,21,10,2,3,4,4,4,3,Stable
+sim_student_005,12,2026-11-29,14,21,10,2,3,4,4,4,3,Stable
+sim_student_005,13,2026-11-30,14,21,10,2,4,5,4,3,3,Stable
+sim_student_005,14,2026-12-01,14,21,10,2,4,4,4,3,3,Stable
+sim_student_006,1,2026-11-18,22,12,19,8,3,2,2,1,5,Under-slept + Anxious
+sim_student_006,2,2026-11-19,22,12,19,8,2,2,2,2,5,Under-slept + Anxious
+sim_student_006,3,2026-11-20,22,12,19,8,2,2,2,1,5,Under-slept + Anxious
+sim_student_006,4,2026-11-21,22,12,19,8,1,2,1,1,5,Under-slept + Anxious
+sim_student_006,5,2026-11-22,22,12,19,8,1,1,1,1,5,Under-slept + Anxious
+sim_student_006,6,2026-11-23,22,12,19,8,2,2,1,1,5,Under-slept + Anxious
+sim_student_006,7,2026-11-24,22,12,19,8,2,2,1,1,5,Under-slept + Anxious
+sim_student_006,8,2026-11-25,22,12,19,8,3,3,1,1,5,Under-slept + Anxious
+sim_student_006,9,2026-11-26,22,12,19,8,3,2,2,1,5,Under-slept + Anxious
+sim_student_006,10,2026-11-27,22,12,19,8,2,1,1,1,4,Under-slept + Anxious
+sim_student_006,11,2026-11-28,22,12,19,8,1,2,1,1,5,Under-slept + Anxious
+sim_student_006,12,2026-11-29,22,12,19,8,2,2,1,1,5,Under-slept + Anxious
+sim_student_006,13,2026-11-30,22,12,19,8,1,1,1,1,5,Under-slept + Anxious
+sim_student_006,14,2026-12-01,22,12,19,8,3,2,1,1,5,Under-slept + Anxious
+sim_student_007,1,2026-11-18,17,18,12,9,4,3,3,3,2,Stable
+sim_student_007,2,2026-11-19,17,18,12,9,4,3,3,4,3,Exam-week Fog
+sim_student_007,3,2026-11-20,17,18,12,9,3,3,4,4,3,Exam-week Fog
+sim_student_007,4,2026-11-21,17,18,12,9,4,3,3,4,4,Exam-week Fog
+sim_student_007,5,2026-11-22,17,18,12,9,4,3,4,3,3,Exam-week Fog
+sim_student_007,6,2026-11-23,17,18,12,9,3,4,3,2,2,Exam-week Fog
+sim_student_007,7,2026-11-24,17,18,12,9,3,3,3,3,4,Exam-week Fog
+sim_student_007,8,2026-11-25,17,18,12,9,2,2,2,1,4,Exam-week Fog
+sim_student_007,9,2026-11-26,17,18,12,9,3,2,3,2,4,Exam-week Fog
+sim_student_007,10,2026-11-27,17,18,12,9,3,2,3,2,4,Exam-week Fog
+sim_student_007,11,2026-11-28,17,18,12,9,2,2,2,1,4,Exam-week Fog
+sim_student_007,12,2026-11-29,17,18,12,9,3,3,2,1,4,Exam-week Fog
+sim_student_007,13,2026-11-30,17,18,12,9,2,3,1,1,4,Exam-week Fog
+sim_student_007,14,2026-12-01,17,18,12,9,1,3,2,1,4,Exam-week Fog
+sim_student_008,1,2026-11-18,29,11,18,12,4,3,2,1,4,High Burden + Low Focus
+sim_student_008,2,2026-11-19,29,11,18,12,2,2,2,1,4,High Burden + Low Focus
+sim_student_008,3,2026-11-20,29,11,18,12,3,2,2,1,5,High Burden + Low Focus
+sim_student_008,4,2026-11-21,29,11,18,12,2,3,1,1,5,High Burden + Low Focus
+sim_student_008,5,2026-11-22,29,11,18,12,3,2,1,1,5,High Burden + Low Focus
+sim_student_008,6,2026-11-23,29,11,18,12,2,2,1,1,4,High Burden + Low Focus
+sim_student_008,7,2026-11-24,29,11,18,12,2,3,1,1,4,High Burden + Low Focus
+sim_student_008,8,2026-11-25,29,11,18,12,2,3,1,1,5,High Burden + Low Focus
+sim_student_008,9,2026-11-26,29,11,18,12,3,2,1,1,5,High Burden + Low Focus
+sim_student_008,10,2026-11-27,29,11,18,12,3,3,2,1,5,High Burden + Low Focus
+sim_student_008,11,2026-11-28,29,11,18,12,2,2,1,1,4,High Burden + Low Focus
+sim_student_008,12,2026-11-29,29,11,18,12,3,2,1,1,5,High Burden + Low Focus
+sim_student_008,13,2026-11-30,29,11,18,12,3,2,1,1,5,High Burden + Low Focus
+sim_student_008,14,2026-12-01,29,11,18,12,3,3,1,1,5,High Burden + Low Focus
+sim_student_009,1,2026-11-18,16,20,11,3,4,4,3,3,2,Stable
+sim_student_009,2,2026-11-19,16,20,11,3,3,4,4,3,2,Stable
+sim_student_009,3,2026-11-20,16,20,11,3,4,5,3,4,3,Stable
+sim_student_009,4,2026-11-21,16,20,11,3,3,3,3,3,3,Stable
+sim_student_009,5,2026-11-22,16,20,11,3,4,3,4,4,3,Stable
+sim_student_009,6,2026-11-23,16,20,11,3,4,4,4,3,3,Stable
+sim_student_009,7,2026-11-24,16,20,11,3,3,4,3,2,3,Stable
+sim_student_009,8,2026-11-25,16,20,11,3,4,4,3,3,3,Stable
+sim_student_009,9,2026-11-26,16,20,11,3,4,5,4,3,3,Stable
+sim_student_009,10,2026-11-27,16,20,11,3,4,4,4,4,3,Stable
+sim_student_009,11,2026-11-28,16,20,11,3,3,3,4,3,4,Stable
+sim_student_009,12,2026-11-29,16,20,11,3,3,4,3,3,3,Stable
+sim_student_009,13,2026-11-30,16,20,11,3,4,4,3,3,3,Stable
+sim_student_009,14,2026-12-01,16,20,11,3,4,4,4,2,3,Stable
+sim_student_010,1,2026-11-18,20,14,16,13,3,2,3,3,4,Under-slept + Anxious
+sim_student_010,2,2026-11-19,20,14,16,13,3,2,2,2,5,Under-slept + Anxious
+sim_student_010,3,2026-11-20,20,14,16,13,1,2,1,1,5,Under-slept + Anxious
+sim_student_010,4,2026-11-21,20,14,16,13,1,1,1,1,5,Under-slept + Anxious
+sim_student_010,5,2026-11-22,20,14,16,13,2,2,1,1,5,Under-slept + Anxious
+sim_student_010,6,2026-11-23,20,14,16,13,2,3,1,1,5,Under-slept + Anxious
+sim_student_010,7,2026-11-24,20,14,16,13,3,3,2,1,5,Under-slept + Anxious
+sim_student_010,8,2026-11-25,20,14,16,13,2,3,3,1,5,Under-slept + Anxious
+sim_student_010,9,2026-11-26,20,14,16,13,3,2,3,2,4,Under-slept + Anxious
+sim_student_010,10,2026-11-27,20,14,16,13,1,1,1,1,5,Under-slept + Anxious
+sim_student_010,11,2026-11-28,20,14,16,13,2,1,1,1,5,Under-slept + Anxious
+sim_student_010,12,2026-11-29,20,14,16,13,1,1,1,1,5,Under-slept + Anxious
+sim_student_010,13,2026-11-30,20,14,16,13,1,2,1,1,5,Under-slept + Anxious
+sim_student_010,14,2026-12-01,20,14,16,13,2,2,1,1,5,Under-slept + Anxious
+sim_student_011,1,2026-11-18,20,14,11,7,2,3,2,1,5,Exam-week Fog
+sim_student_011,2,2026-11-19,20,14,11,7,4,3,2,2,4,Exam-week Fog
+sim_student_011,3,2026-11-20,20,14,11,7,4,3,3,3,3,Exam-week Fog
+sim_student_011,4,2026-11-21,20,14,11,7,4,3,2,3,3,Exam-week Fog
+sim_student_011,5,2026-11-22,20,14,11,7,3,3,3,4,3,Exam-week Fog
+sim_student_011,6,2026-11-23,20,14,11,7,4,3,3,3,3,Exam-week Fog
+sim_student_011,7,2026-11-24,20,14,11,7,3,4,4,3,4,Exam-week Fog
+sim_student_011,8,2026-11-25,20,14,11,7,3,2,3,2,4,Exam-week Fog
+sim_student_011,9,2026-11-26,20,14,11,7,3,2,3,2,3,Exam-week Fog
+sim_student_011,10,2026-11-27,20,14,11,7,2,2,3,2,5,Exam-week Fog
+sim_student_011,11,2026-11-28,20,14,11,7,2,3,2,1,5,Exam-week Fog
+sim_student_011,12,2026-11-29,20,14,11,7,2,2,1,1,5,Exam-week Fog
+sim_student_011,13,2026-11-30,20,14,11,7,3,3,2,1,5,Exam-week Fog
+sim_student_011,14,2026-12-01,20,14,11,7,2,2,2,1,5,Exam-week Fog
+sim_student_012,1,2026-11-18,25,10,16,10,2,2,1,1,5,High Burden + Low Focus
+sim_student_012,2,2026-11-19,25,10,16,10,3,2,1,1,5,High Burden + Low Focus
+sim_student_012,3,2026-11-20,25,10,16,10,3,3,1,1,4,High Burden + Low Focus
+sim_student_012,4,2026-11-21,25,10,16,10,3,2,1,1,4,High Burden + Low Focus
+sim_student_012,5,2026-11-22,25,10,16,10,2,3,1,1,4,High Burden + Low Focus
+sim_student_012,6,2026-11-23,25,10,16,10,2,2,2,1,4,High Burden + Low Focus
+sim_student_012,7,2026-11-24,25,10,16,10,1,2,1,1,5,High Burden + Low Focus
+sim_student_012,8,2026-11-25,25,10,16,10,1,3,1,1,5,High Burden + Low Focus
+sim_student_012,9,2026-11-26,25,10,16,10,2,2,1,1,5,High Burden + Low Focus
+sim_student_012,10,2026-11-27,25,10,16,10,2,3,1,1,5,High Burden + Low Focus
+sim_student_012,11,2026-11-28,25,10,16,10,3,3,2,1,5,High Burden + Low Focus
+sim_student_012,12,2026-11-29,25,10,16,10,3,2,1,1,5,High Burden + Low Focus
+sim_student_012,13,2026-11-30,25,10,16,10,3,2,2,1,4,High Burden + Low Focus
+sim_student_012,14,2026-12-01,25,10,16,10,3,2,1,1,4,High Burden + Low Focus
+sim_student_013,1,2026-11-18,12,18,9,2,3,4,3,3,3,Stable
+sim_student_013,2,2026-11-19,12,18,9,2,3,4,3,2,3,Stable
+sim_student_013,3,2026-11-20,12,18,9,2,4,4,3,3,3,Stable
+sim_student_013,4,2026-11-21,12,18,9,2,5,4,3,3,3,Stable
+sim_student_013,5,2026-11-22,12,18,9,2,5,4,3,3,2,Stable
+sim_student_013,6,2026-11-23,12,18,9,2,4,4,4,4,3,Stable
+sim_student_013,7,2026-11-24,12,18,9,2,4,4,4,4,2,Stable
+sim_student_013,8,2026-11-25,12,18,9,2,4,4,4,4,2,Stable
+sim_student_013,9,2026-11-26,12,18,9,2,4,3,4,3,2,Stable
+sim_student_013,10,2026-11-27,12,18,9,2,4,4,3,4,3,Stable
+sim_student_013,11,2026-11-28,12,18,9,2,5,4,4,3,2,Stable
+sim_student_013,12,2026-11-29,12,18,9,2,4,4,3,4,3,Stable
+sim_student_013,13,2026-11-30,12,18,9,2,4,4,3,3,3,Stable
+sim_student_013,14,2026-12-01,12,18,9,2,4,5,4,4,3,Stable
+sim_student_014,1,2026-11-18,28,13,14,9,3,3,3,2,5,Under-slept + Anxious
+sim_student_014,2,2026-11-19,28,13,14,9,3,2,2,1,5,Under-slept + Anxious
+sim_student_014,3,2026-11-20,28,13,14,9,2,1,1,1,5,Under-slept + Anxious
+sim_student_014,4,2026-11-21,28,13,14,9,1,1,1,1,5,Under-slept + Anxious
+sim_student_014,5,2026-11-22,28,13,14,9,1,2,1,1,5,Under-slept + Anxious
+sim_student_014,6,2026-11-23,28,13,14,9,1,2,1,1,5,Under-slept + Anxious
+sim_student_014,7,2026-11-24,28,13,14,9,3,2,1,1,5,Under-slept + Anxious
+sim_student_014,8,2026-11-25,28,13,14,9,3,2,1,1,5,Under-slept + Anxious
+sim_student_014,9,2026-11-26,28,13,14,9,2,2,2,1,5,Under-slept + Anxious
+sim_student_014,10,2026-11-27,28,13,14,9,2,2,2,1,5,Under-slept + Anxious
+sim_student_014,11,2026-11-28,28,13,14,9,1,1,1,1,5,Under-slept + Anxious
+sim_student_014,12,2026-11-29,28,13,14,9,2,2,1,1,5,Under-slept + Anxious
+sim_student_014,13,2026-11-30,28,13,14,9,2,2,1,1,5,Under-slept + Anxious
+sim_student_014,14,2026-12-01,28,13,14,9,3,2,1,1,5,Under-slept + Anxious
+sim_student_015,1,2026-11-18,22,16,11,6,3,4,3,2,3,Exam-week Fog
+sim_student_015,2,2026-11-19,22,16,11,6,3,3,3,3,3,Exam-week Fog
+sim_student_015,3,2026-11-20,22,16,11,6,4,4,3,2,4,Exam-week Fog
+sim_student_015,4,2026-11-21,22,16,11,6,3,2,3,3,4,Exam-week Fog
+sim_student_015,5,2026-11-22,22,16,11,6,4,3,3,2,4,Exam-week Fog
+sim_student_015,6,2026-11-23,22,16,11,6,3,4,3,3,4,Exam-week Fog
+sim_student_015,7,2026-11-24,22,16,11,6,3,4,3,3,4,Exam-week Fog
+sim_student_015,8,2026-11-25,22,16,11,6,2,2,3,2,4,Exam-week Fog
+sim_student_015,9,2026-11-26,22,16,11,6,2,2,2,1,5,Exam-week Fog
+sim_student_015,10,2026-11-27,22,16,11,6,3,2,2,1,5,Exam-week Fog
+sim_student_015,11,2026-11-28,22,16,11,6,2,3,2,1,5,Exam-week Fog
+sim_student_015,12,2026-11-29,22,16,11,6,2,2,2,1,5,Exam-week Fog
+sim_student_015,13,2026-11-30,22,16,11,6,2,2,1,1,5,Exam-week Fog
+sim_student_015,14,2026-12-01,22,16,11,6,2,3,2,1,5,Exam-week Fog
+sim_student_016,1,2026-11-18,30,9,21,7,3,2,2,1,4,High Burden + Low Focus
+sim_student_016,2,2026-11-19,30,9,21,7,2,3,1,1,4,High Burden + Low Focus
+sim_student_016,3,2026-11-20,30,9,21,7,3,2,1,1,5,High Burden + Low Focus
+sim_student_016,4,2026-11-21,30,9,21,7,3,3,2,1,5,High Burden + Low Focus
+sim_student_016,5,2026-11-22,30,9,21,7,3,3,1,1,5,High Burden + Low Focus
+sim_student_016,6,2026-11-23,30,9,21,7,2,3,2,1,5,High Burden + Low Focus
+sim_student_016,7,2026-11-24,30,9,21,7,2,2,1,1,5,High Burden + Low Focus
+sim_student_016,8,2026-11-25,30,9,21,7,2,3,1,1,5,High Burden + Low Focus
+sim_student_016,9,2026-11-26,30,9,21,7,2,2,1,1,5,High Burden + Low Focus
+sim_student_016,10,2026-11-27,30,9,21,7,3,2,1,1,5,High Burden + Low Focus
+sim_student_016,11,2026-11-28,30,9,21,7,2,3,1,1,5,High Burden + Low Focus
+sim_student_016,12,2026-11-29,30,9,21,7,3,2,1,1,5,High Burden + Low Focus
+sim_student_016,13,2026-11-30,30,9,21,7,1,2,1,1,5,High Burden + Low Focus
+sim_student_016,14,2026-12-01,30,9,21,7,2,3,1,1,5,High Burden + Low Focus
+sim_student_017,1,2026-11-18,16,17,11,4,4,4,4,2,3,Stable
+sim_student_017,2,2026-11-19,16,17,11,4,3,4,4,3,3,Stable
+sim_student_017,3,2026-11-20,16,17,11,4,3,4,5,3,4,Stable
+sim_student_017,4,2026-11-21,16,17,11,4,4,4,3,2,3,Stable
+sim_student_017,5,2026-11-22,16,17,11,4,4,3,3,3,3,Stable
+sim_student_017,6,2026-11-23,16,17,11,4,4,3,4,4,3,Stable
+sim_student_017,7,2026-11-24,16,17,11,4,4,3,3,3,3,Stable
+sim_student_017,8,2026-11-25,16,17,11,4,4,5,4,4,3,Stable
+sim_student_017,9,2026-11-26,16,17,11,4,5,5,3,4,3,Stable
+sim_student_017,10,2026-11-27,16,17,11,4,3,3,4,3,3,Stable
+sim_student_017,11,2026-11-28,16,17,11,4,4,4,3,4,3,Stable
+sim_student_017,12,2026-11-29,16,17,11,4,4,5,3,3,3,Stable
+sim_student_017,13,2026-11-30,16,17,11,4,3,3,3,3,2,Stable
+sim_student_017,14,2026-12-01,16,17,11,4,5,4,4,4,3,Stable
+sim_student_018,1,2026-11-18,23,12,14,10,3,2,2,2,4,Under-slept + Anxious
+sim_student_018,2,2026-11-19,23,12,14,10,2,2,2,1,5,Under-slept + Anxious
+sim_student_018,3,2026-11-20,23,12,14,10,2,2,2,1,5,Under-slept + Anxious
+sim_student_018,4,2026-11-21,23,12,14,10,1,2,1,1,5,Under-slept + Anxious
+sim_student_018,5,2026-11-22,23,12,14,10,1,1,1,1,5,Under-slept + Anxious
+sim_student_018,6,2026-11-23,23,12,14,10,2,1,1,1,5,Under-slept + Anxious
+sim_student_018,7,2026-11-24,23,12,14,10,3,2,2,1,5,Under-slept + Anxious
+sim_student_018,8,2026-11-25,23,12,14,10,2,3,1,1,5,Under-slept + Anxious
+sim_student_018,9,2026-11-26,23,12,14,10,2,3,2,2,5,Under-slept + Anxious
+sim_student_018,10,2026-11-27,23,12,14,10,2,1,2,1,5,Under-slept + Anxious
+sim_student_018,11,2026-11-28,23,12,14,10,1,2,1,1,5,Under-slept + Anxious
+sim_student_018,12,2026-11-29,23,12,14,10,1,1,1,1,5,Under-slept + Anxious
+sim_student_018,13,2026-11-30,23,12,14,10,1,2,1,1,5,Under-slept + Anxious
+sim_student_018,14,2026-12-01,23,12,14,10,2,2,1,1,5,Under-slept + Anxious
+sim_student_019,1,2026-11-18,16,18,14,10,3,3,3,3,2,Stable
+sim_student_019,2,2026-11-19,16,18,14,10,4,3,2,3,2,Stable
+sim_student_019,3,2026-11-20,16,18,14,10,2,3,2,2,3,Exam-week Fog
+sim_student_019,4,2026-11-21,16,18,14,10,4,4,4,3,3,Exam-week Fog
+sim_student_019,5,2026-11-22,16,18,14,10,3,4,3,3,3,Exam-week Fog
+sim_student_019,6,2026-11-23,16,18,14,10,3,3,4,2,3,Exam-week Fog
+sim_student_019,7,2026-11-24,16,18,14,10,3,4,2,3,3,Exam-week Fog
+sim_student_019,8,2026-11-25,16,18,14,10,2,2,3,2,4,Exam-week Fog
+sim_student_019,9,2026-11-26,16,18,14,10,4,2,2,2,4,Exam-week Fog
+sim_student_019,10,2026-11-27,16,18,14,10,2,2,3,1,4,Exam-week Fog
+sim_student_019,11,2026-11-28,16,18,14,10,3,2,2,1,4,Exam-week Fog
+sim_student_019,12,2026-11-29,16,18,14,10,2,3,2,1,4,Exam-week Fog
+sim_student_019,13,2026-11-30,16,18,14,10,2,2,2,1,5,Exam-week Fog
+sim_student_019,14,2026-12-01,16,18,14,10,3,2,2,1,4,Exam-week Fog
+sim_student_020,1,2026-11-18,30,14,15,11,2,3,1,1,4,High Burden + Low Focus
+sim_student_020,2,2026-11-19,30,14,15,11,3,3,1,1,5,High Burden + Low Focus
+sim_student_020,3,2026-11-20,30,14,15,11,3,1,1,1,5,High Burden + Low Focus
+sim_student_020,4,2026-11-21,30,14,15,11,3,3,1,1,5,High Burden + Low Focus
+sim_student_020,5,2026-11-22,30,14,15,11,2,3,1,1,5,High Burden + Low Focus
+sim_student_020,6,2026-11-23,30,14,15,11,4,3,2,1,5,High Burden + Low Focus
+sim_student_020,7,2026-11-24,30,14,15,11,3,2,2,1,4,High Burden + Low Focus
+sim_student_020,8,2026-11-25,30,14,15,11,3,3,2,2,4,High Burden + Low Focus
+sim_student_020,9,2026-11-26,30,14,15,11,2,4,1,1,5,High Burden + Low Focus
+sim_student_020,10,2026-11-27,30,14,15,11,2,4,2,1,5,High Burden + Low Focus
+sim_student_020,11,2026-11-28,30,14,15,11,2,2,1,1,5,High Burden + Low Focus
+sim_student_020,12,2026-11-29,30,14,15,11,2,3,1,1,5,High Burden + Low Focus
+sim_student_020,13,2026-11-30,30,14,15,11,2,2,1,1,5,High Burden + Low Focus
+sim_student_020,14,2026-12-01,30,14,15,11,3,2,1,1,4,High Burden + Low Focus
+sim_student_021,1,2026-11-18,17,19,11,2,3,5,4,4,3,Stable
+sim_student_021,2,2026-11-19,17,19,11,2,5,4,4,4,3,Stable
+sim_student_021,3,2026-11-20,17,19,11,2,4,4,4,5,3,Stable
+sim_student_021,4,2026-11-21,17,19,11,2,4,5,4,3,3,Stable
+sim_student_021,5,2026-11-22,17,19,11,2,4,4,4,3,3,Stable
+sim_student_021,6,2026-11-23,17,19,11,2,3,3,3,3,3,Stable
+sim_student_021,7,2026-11-24,17,19,11,2,4,3,3,4,3,Stable
+sim_student_021,8,2026-11-25,17,19,11,2,3,4,4,3,3,Stable
+sim_student_021,9,2026-11-26,17,19,11,2,4,4,4,4,3,Stable
+sim_student_021,10,2026-11-27,17,19,11,2,3,4,4,3,3,Stable
+sim_student_021,11,2026-11-28,17,19,11,2,4,4,4,3,3,Stable
+sim_student_021,12,2026-11-29,17,19,11,2,3,4,3,3,3,Stable
+sim_student_021,13,2026-11-30,17,19,11,2,5,4,3,2,3,Stable
+sim_student_021,14,2026-12-01,17,19,11,2,4,5,4,4,3,Stable
+sim_student_022,1,2026-11-18,26,13,19,10,2,2,1,1,5,Under-slept + Anxious
+sim_student_022,2,2026-11-19,26,13,19,10,2,2,1,1,5,Under-slept + Anxious
+sim_student_022,3,2026-11-20,26,13,19,10,1,2,1,1,5,Under-slept + Anxious
+sim_student_022,4,2026-11-21,26,13,19,10,2,2,1,1,5,Under-slept + Anxious
+sim_student_022,5,2026-11-22,26,13,19,10,2,1,1,1,5,Under-slept + Anxious
+sim_student_022,6,2026-11-23,26,13,19,10,2,1,1,1,5,Under-slept + Anxious
+sim_student_022,7,2026-11-24,26,13,19,10,3,2,1,1,5,Under-slept + Anxious
+sim_student_022,8,2026-11-25,26,13,19,10,3,2,1,1,5,Under-slept + Anxious
+sim_student_022,9,2026-11-26,26,13,19,10,2,2,1,1,5,Under-slept + Anxious
+sim_student_022,10,2026-11-27,26,13,19,10,1,1,1,1,5,Under-slept + Anxious
+sim_student_022,11,2026-11-28,26,13,19,10,1,1,1,1,5,Under-slept + Anxious
+sim_student_022,12,2026-11-29,26,13,19,10,1,2,1,1,5,Under-slept + Anxious
+sim_student_022,13,2026-11-30,26,13,19,10,1,1,1,1,5,Under-slept + Anxious
+sim_student_022,14,2026-12-01,26,13,19,10,3,3,1,1,5,Under-slept + Anxious
+sim_student_023,1,2026-11-18,17,15,12,9,2,4,2,1,4,Exam-week Fog
+sim_student_023,2,2026-11-19,17,15,12,9,3,3,2,2,4,Exam-week Fog
+sim_student_023,3,2026-11-20,17,15,12,9,4,3,3,3,3,Exam-week Fog
+sim_student_023,4,2026-11-21,17,15,12,9,4,4,3,4,3,Exam-week Fog
+sim_student_023,5,2026-11-22,17,15,12,9,4,3,3,3,3,Exam-week Fog
+sim_student_023,6,2026-11-23,17,15,12,9,3,3,3,3,3,Exam-week Fog
+sim_student_023,7,2026-11-24,17,15,12,9,5,3,3,3,3,Exam-week Fog
+sim_student_023,8,2026-11-25,17,15,12,9,2,3,3,3,4,Exam-week Fog
+sim_student_023,9,2026-11-26,17,15,12,9,1,3,3,1,5,Exam-week Fog
+sim_student_023,10,2026-11-27,17,15,12,9,2,2,2,1,5,Exam-week Fog
+sim_student_023,11,2026-11-28,17,15,12,9,1,3,1,1,5,Exam-week Fog
+sim_student_023,12,2026-11-29,17,15,12,9,2,1,1,1,5,Exam-week Fog
+sim_student_023,13,2026-11-30,17,15,12,9,2,3,1,1,5,Exam-week Fog
+sim_student_023,14,2026-12-01,17,15,12,9,3,2,1,1,5,Exam-week Fog
+sim_student_024,1,2026-11-18,27,13,17,12,3,2,3,2,3,High Burden + Low Focus
+sim_student_024,2,2026-11-19,27,13,17,12,4,3,2,2,4,High Burden + Low Focus
+sim_student_024,3,2026-11-20,27,13,17,12,3,2,2,2,3,High Burden + Low Focus
+sim_student_024,4,2026-11-21,27,13,17,12,3,2,1,1,4,High Burden + Low Focus
+sim_student_024,5,2026-11-22,27,13,17,12,2,2,1,1,4,High Burden + Low Focus
+sim_student_024,6,2026-11-23,27,13,17,12,3,2,1,1,4,High Burden + Low Focus
+sim_student_024,7,2026-11-24,27,13,17,12,3,3,1,1,4,High Burden + Low Focus
+sim_student_024,8,2026-11-25,27,13,17,12,2,2,1,2,4,High Burden + Low Focus
+sim_student_024,9,2026-11-26,27,13,17,12,2,3,1,1,4,High Burden + Low Focus
+sim_student_024,10,2026-11-27,27,13,17,12,1,3,1,1,5,High Burden + Low Focus
+sim_student_024,11,2026-11-28,27,13,17,12,3,2,1,1,4,High Burden + Low Focus
+sim_student_024,12,2026-11-29,27,13,17,12,3,2,1,1,4,High Burden + Low Focus
+sim_student_024,13,2026-11-30,27,13,17,12,3,2,2,1,4,High Burden + Low Focus
+sim_student_024,14,2026-12-01,27,13,17,12,4,3,2,1,3,High Burden + Low Focus
+sim_student_025,1,2026-11-18,10,21,7,4,4,4,4,3,2,Stable
+sim_student_025,2,2026-11-19,10,21,7,4,5,3,3,3,2,Stable
+sim_student_025,3,2026-11-20,10,21,7,4,4,5,4,4,2,Stable
+sim_student_025,4,2026-11-21,10,21,7,4,4,4,4,4,3,Stable
+sim_student_025,5,2026-11-22,10,21,7,4,4,4,4,4,3,Stable
+sim_student_025,6,2026-11-23,10,21,7,4,4,5,5,4,3,Stable
+sim_student_025,7,2026-11-24,10,21,7,4,3,4,4,3,3,Stable
+sim_student_025,8,2026-11-25,10,21,7,4,4,3,4,5,3,Stable
+sim_student_025,9,2026-11-26,10,21,7,4,4,4,3,3,4,Stable
+sim_student_025,10,2026-11-27,10,21,7,4,4,3,3,4,3,Stable
+sim_student_025,11,2026-11-28,10,21,7,4,4,4,2,3,3,Stable
+sim_student_025,12,2026-11-29,10,21,7,4,5,5,3,3,3,Stable
+sim_student_025,13,2026-11-30,10,21,7,4,3,4,4,3,3,Stable
+sim_student_025,14,2026-12-01,10,21,7,4,4,4,4,3,3,Stable
+sim_student_026,1,2026-11-18,23,15,14,9,2,2,2,2,4,Under-slept + Anxious
+sim_student_026,2,2026-11-19,23,15,14,9,2,2,2,1,4,Under-slept + Anxious
+sim_student_026,3,2026-11-20,23,15,14,9,2,2,1,1,5,Under-slept + Anxious
+sim_student_026,4,2026-11-21,23,15,14,9,2,2,1,1,5,Under-slept + Anxious
+sim_student_026,5,2026-11-22,23,15,14,9,2,2,1,1,5,Under-slept + Anxious
+sim_student_026,6,2026-11-23,23,15,14,9,2,1,1,1,5,Under-slept + Anxious
+sim_student_026,7,2026-11-24,23,15,14,9,2,2,1,1,5,Under-slept + Anxious
+sim_student_026,8,2026-11-25,23,15,14,9,2,3,1,1,5,Under-slept + Anxious
+sim_student_026,9,2026-11-26,23,15,14,9,3,2,1,1,4,Under-slept + Anxious
+sim_student_026,10,2026-11-27,23,15,14,9,1,1,1,1,5,Under-slept + Anxious
+sim_student_026,11,2026-11-28,23,15,14,9,1,2,1,1,5,Under-slept + Anxious
+sim_student_026,12,2026-11-29,23,15,14,9,2,2,1,1,5,Under-slept + Anxious
+sim_student_026,13,2026-11-30,23,15,14,9,2,2,1,1,5,Under-slept + Anxious
+sim_student_026,14,2026-12-01,23,15,14,9,3,2,1,1,5,Under-slept + Anxious
+sim_student_027,1,2026-11-18,17,17,11,8,3,3,3,3,4,Exam-week Fog
+sim_student_027,2,2026-11-19,17,17,11,8,3,4,4,3,3,Exam-week Fog
+sim_student_027,3,2026-11-20,17,17,11,8,2,3,2,2,4,Exam-week Fog
+sim_student_027,4,2026-11-21,17,17,11,8,4,4,3,2,3,Exam-week Fog
+sim_student_027,5,2026-11-22,17,17,11,8,3,3,2,2,4,Exam-week Fog
+sim_student_027,6,2026-11-23,17,17,11,8,3,3,3,3,4,Exam-week Fog
+sim_student_027,7,2026-11-24,17,17,11,8,4,3,3,3,3,Exam-week Fog
+sim_student_027,8,2026-11-25,17,17,11,8,2,2,3,1,4,Exam-week Fog
+sim_student_027,9,2026-11-26,17,17,11,8,3,1,2,1,4,Exam-week Fog
+sim_student_027,10,2026-11-27,17,17,11,8,1,2,2,1,4,Exam-week Fog
+sim_student_027,11,2026-11-28,17,17,11,8,2,2,1,1,4,Exam-week Fog
+sim_student_027,12,2026-11-29,17,17,11,8,3,1,1,1,4,Exam-week Fog
+sim_student_027,13,2026-11-30,17,17,11,8,2,3,2,1,4,Exam-week Fog
+sim_student_027,14,2026-12-01,17,17,11,8,2,2,2,1,4,Exam-week Fog
+sim_student_028,1,2026-11-18,29,9,17,7,2,2,1,1,5,High Burden + Low Focus
+sim_student_028,2,2026-11-19,29,9,17,7,3,1,1,1,5,High Burden + Low Focus
+sim_student_028,3,2026-11-20,29,9,17,7,3,2,1,1,4,High Burden + Low Focus
+sim_student_028,4,2026-11-21,29,9,17,7,2,2,1,1,4,High Burden + Low Focus
+sim_student_028,5,2026-11-22,29,9,17,7,3,2,1,1,5,High Burden + Low Focus
+sim_student_028,6,2026-11-23,29,9,17,7,2,2,1,1,4,High Burden + Low Focus
+sim_student_028,7,2026-11-24,29,9,17,7,1,3,1,1,5,High Burden + Low Focus
+sim_student_028,8,2026-11-25,29,9,17,7,2,2,1,1,5,High Burden + Low Focus
+sim_student_028,9,2026-11-26,29,9,17,7,3,2,1,1,5,High Burden + Low Focus
+sim_student_028,10,2026-11-27,29,9,17,7,3,3,2,1,5,High Burden + Low Focus
+sim_student_028,11,2026-11-28,29,9,17,7,3,2,1,1,5,High Burden + Low Focus
+sim_student_028,12,2026-11-29,29,9,17,7,2,3,1,1,4,High Burden + Low Focus
+sim_student_028,13,2026-11-30,29,9,17,7,3,2,2,1,5,High Burden + Low Focus
+sim_student_028,14,2026-12-01,29,9,17,7,4,3,2,1,5,High Burden + Low Focus
+sim_student_029,1,2026-11-18,16,20,7,2,4,4,4,3,3,Stable
+sim_student_029,2,2026-11-19,16,20,7,2,4,3,3,2,3,Stable
+sim_student_029,3,2026-11-20,16,20,7,2,4,4,4,4,3,Stable
+sim_student_029,4,2026-11-21,16,20,7,2,4,4,4,4,3,Stable
+sim_student_029,5,2026-11-22,16,20,7,2,3,4,4,4,3,Stable
+sim_student_029,6,2026-11-23,16,20,7,2,4,3,3,3,3,Stable
+sim_student_029,7,2026-11-24,16,20,7,2,4,4,4,4,2,Stable
+sim_student_029,8,2026-11-25,16,20,7,2,5,4,4,3,3,Stable
+sim_student_029,9,2026-11-26,16,20,7,2,4,4,3,3,4,Stable
+sim_student_029,10,2026-11-27,16,20,7,2,4,4,4,3,4,Stable
+sim_student_029,11,2026-11-28,16,20,7,2,4,4,4,3,3,Stable
+sim_student_029,12,2026-11-29,16,20,7,2,4,4,3,3,3,Stable
+sim_student_029,13,2026-11-30,16,20,7,2,3,4,4,3,3,Stable
+sim_student_029,14,2026-12-01,16,20,7,2,4,5,4,3,3,Stable
+sim_student_030,1,2026-11-18,28,13,13,12,2,3,2,1,5,Under-slept + Anxious
+sim_student_030,2,2026-11-19,28,13,13,12,3,3,2,2,5,Under-slept + Anxious
+sim_student_030,3,2026-11-20,28,13,13,12,2,1,1,1,5,Under-slept + Anxious
+sim_student_030,4,2026-11-21,28,13,13,12,1,2,1,1,5,Under-slept + Anxious
+sim_student_030,5,2026-11-22,28,13,13,12,2,2,1,1,5,Under-slept + Anxious
+sim_student_030,6,2026-11-23,28,13,13,12,1,2,1,1,5,Under-slept + Anxious
+sim_student_030,7,2026-11-24,28,13,13,12,3,2,1,1,5,Under-slept + Anxious
+sim_student_030,8,2026-11-25,28,13,13,12,2,3,1,1,5,Under-slept + Anxious
+sim_student_030,9,2026-11-26,28,13,13,12,2,3,1,1,5,Under-slept + Anxious
+sim_student_030,10,2026-11-27,28,13,13,12,1,2,1,1,5,Under-slept + Anxious
+sim_student_030,11,2026-11-28,28,13,13,12,1,1,2,1,5,Under-slept + Anxious
+sim_student_030,12,2026-11-29,28,13,13,12,1,1,1,1,5,Under-slept + Anxious
+sim_student_030,13,2026-11-30,28,13,13,12,1,2,1,1,5,Under-slept + Anxious
+sim_student_030,14,2026-12-01,28,13,13,12,3,2,1,1,5,Under-slept + Anxious
+sim_student_031,1,2026-11-18,20,13,14,6,4,4,4,4,3,Exam-week Fog
+sim_student_031,2,2026-11-19,20,13,14,6,3,3,3,3,3,Exam-week Fog
+sim_student_031,3,2026-11-20,20,13,14,6,3,3,3,3,3,Exam-week Fog
+sim_student_031,4,2026-11-21,20,13,14,6,4,4,3,3,4,Exam-week Fog
+sim_student_031,5,2026-11-22,20,13,14,6,3,3,2,2,3,Exam-week Fog
+sim_student_031,6,2026-11-23,20,13,14,6,3,4,3,2,3,Exam-week Fog
+sim_student_031,7,2026-11-24,20,13,14,6,3,3,3,3,3,Exam-week Fog
+sim_student_031,8,2026-11-25,20,13,14,6,2,2,2,1,4,Exam-week Fog
+sim_student_031,9,2026-11-26,20,13,14,6,2,2,2,1,5,Exam-week Fog
+sim_student_031,10,2026-11-27,20,13,14,6,2,2,1,1,5,Exam-week Fog
+sim_student_031,11,2026-11-28,20,13,14,6,3,3,1,1,5,Exam-week Fog
+sim_student_031,12,2026-11-29,20,13,14,6,2,2,1,1,5,Exam-week Fog
+sim_student_031,13,2026-11-30,20,13,14,6,2,2,1,1,5,Exam-week Fog
+sim_student_031,14,2026-12-01,20,13,14,6,2,3,2,1,5,Exam-week Fog
+sim_student_032,1,2026-11-18,32,11,19,11,2,2,1,1,5,High Burden + Low Focus
+sim_student_032,2,2026-11-19,32,11,19,11,2,3,1,1,5,High Burden + Low Focus
+sim_student_032,3,2026-11-20,32,11,19,11,3,2,1,1,5,High Burden + Low Focus
+sim_student_032,4,2026-11-21,32,11,19,11,3,2,1,1,5,High Burden + Low Focus
+sim_student_032,5,2026-11-22,32,11,19,11,3,2,1,1,5,High Burden + Low Focus
+sim_student_032,6,2026-11-23,32,11,19,11,3,1,1,1,5,High Burden + Low Focus
+sim_student_032,7,2026-11-24,32,11,19,11,3,3,1,1,5,High Burden + Low Focus
+sim_student_032,8,2026-11-25,32,11,19,11,2,3,1,1,5,High Burden + Low Focus
+sim_student_032,9,2026-11-26,32,11,19,11,3,1,1,1,5,High Burden + Low Focus
+sim_student_032,10,2026-11-27,32,11,19,11,1,3,1,1,5,High Burden + Low Focus
+sim_student_032,11,2026-11-28,32,11,19,11,3,3,1,1,5,High Burden + Low Focus
+sim_student_032,12,2026-11-29,32,11,19,11,2,3,1,1,5,High Burden + Low Focus
+sim_student_032,13,2026-11-30,32,11,19,11,3,3,2,1,5,High Burden + Low Focus
+sim_student_032,14,2026-12-01,32,11,19,11,2,2,1,1,4,High Burden + Low Focus
+sim_student_033,1,2026-11-18,16,19,8,5,5,4,4,4,3,Stable
+sim_student_033,2,2026-11-19,16,19,8,5,4,5,4,3,3,Stable
+sim_student_033,3,2026-11-20,16,19,8,5,4,4,5,4,3,Stable
+sim_student_033,4,2026-11-21,16,19,8,5,5,5,4,4,2,Stable
+sim_student_033,5,2026-11-22,16,19,8,5,3,5,4,3,3,Stable
+sim_student_033,6,2026-11-23,16,19,8,5,3,4,4,4,3,Stable
+sim_student_033,7,2026-11-24,16,19,8,5,5,5,4,4,3,Stable
+sim_student_033,8,2026-11-25,16,19,8,5,4,3,4,3,3,Stable
+sim_student_033,9,2026-11-26,16,19,8,5,4,4,4,4,3,Stable
+sim_student_033,10,2026-11-27,16,19,8,5,4,4,4,2,2,Stable
+sim_student_033,11,2026-11-28,16,19,8,5,4,4,4,4,3,Stable
+sim_student_033,12,2026-11-29,16,19,8,5,3,4,4,4,4,Stable
+sim_student_033,13,2026-11-30,16,19,8,5,5,4,3,2,4,Stable
+sim_student_033,14,2026-12-01,16,19,8,5,4,4,4,2,3,Stable
+sim_student_034,1,2026-11-18,20,12,13,12,2,2,1,1,5,Under-slept + Anxious
+sim_student_034,2,2026-11-19,20,12,13,12,2,3,1,1,5,Under-slept + Anxious
+sim_student_034,3,2026-11-20,20,12,13,12,2,2,1,1,5,Under-slept + Anxious
+sim_student_034,4,2026-11-21,20,12,13,12,2,1,1,1,5,Under-slept + Anxious
+sim_student_034,5,2026-11-22,20,12,13,12,1,2,1,1,5,Under-slept + Anxious
+sim_student_034,6,2026-11-23,20,12,13,12,1,1,1,1,5,Under-slept + Anxious
+sim_student_034,7,2026-11-24,20,12,13,12,1,2,1,1,5,Under-slept + Anxious
+sim_student_034,8,2026-11-25,20,12,13,12,2,3,1,1,5,Under-slept + Anxious
+sim_student_034,9,2026-11-26,20,12,13,12,3,1,1,1,5,Under-slept + Anxious
+sim_student_034,10,2026-11-27,20,12,13,12,1,2,2,1,5,Under-slept + Anxious
+sim_student_034,11,2026-11-28,20,12,13,12,1,2,1,1,5,Under-slept + Anxious
+sim_student_034,12,2026-11-29,20,12,13,12,2,1,1,1,5,Under-slept + Anxious
+sim_student_034,13,2026-11-30,20,12,13,12,2,2,1,1,5,Under-slept + Anxious
+sim_student_034,14,2026-12-01,20,12,13,12,3,3,3,1,5,Under-slept + Anxious
+sim_student_035,1,2026-11-18,22,18,12,10,3,3,3,3,3,Exam-week Fog
+sim_student_035,2,2026-11-19,22,18,12,10,4,4,3,2,2,Stable
+sim_student_035,3,2026-11-20,22,18,12,10,3,3,3,3,3,Exam-week Fog
+sim_student_035,4,2026-11-21,22,18,12,10,3,3,4,3,4,Exam-week Fog
+sim_student_035,5,2026-11-22,22,18,12,10,3,3,3,2,4,Exam-week Fog
+sim_student_035,6,2026-11-23,22,18,12,10,4,2,3,2,4,Exam-week Fog
+sim_student_035,7,2026-11-24,22,18,12,10,4,3,3,3,3,Exam-week Fog
+sim_student_035,8,2026-11-25,22,18,12,10,2,2,3,2,4,Exam-week Fog
+sim_student_035,9,2026-11-26,22,18,12,10,3,2,3,2,4,Exam-week Fog
+sim_student_035,10,2026-11-27,22,18,12,10,3,2,1,1,4,Exam-week Fog
+sim_student_035,11,2026-11-28,22,18,12,10,2,2,2,1,5,Exam-week Fog
+sim_student_035,12,2026-11-29,22,18,12,10,3,3,2,1,5,Exam-week Fog
+sim_student_035,13,2026-11-30,22,18,12,10,2,3,2,1,5,Exam-week Fog
+sim_student_035,14,2026-12-01,22,18,12,10,2,2,2,1,5,Exam-week Fog
+sim_student_036,1,2026-11-18,26,13,20,12,2,1,1,1,5,High Burden + Low Focus
+sim_student_036,2,2026-11-19,26,13,20,12,2,3,1,1,5,High Burden + Low Focus
+sim_student_036,3,2026-11-20,26,13,20,12,3,2,1,1,5,High Burden + Low Focus
+sim_student_036,4,2026-11-21,26,13,20,12,2,3,1,1,5,High Burden + Low Focus
+sim_student_036,5,2026-11-22,26,13,20,12,2,3,1,1,5,High Burden + Low Focus
+sim_student_036,6,2026-11-23,26,13,20,12,4,1,1,1,4,High Burden + Low Focus
+sim_student_036,7,2026-11-24,26,13,20,12,2,1,1,1,4,High Burden + Low Focus
+sim_student_036,8,2026-11-25,26,13,20,12,3,3,2,1,4,High Burden + Low Focus
+sim_student_036,9,2026-11-26,26,13,20,12,3,3,2,1,4,High Burden + Low Focus
+sim_student_036,10,2026-11-27,26,13,20,12,3,1,2,1,5,High Burden + Low Focus
+sim_student_036,11,2026-11-28,26,13,20,12,3,3,2,1,4,High Burden + Low Focus
+sim_student_036,12,2026-11-29,26,13,20,12,2,3,2,1,4,High Burden + Low Focus
+sim_student_036,13,2026-11-30,26,13,20,12,3,3,2,1,5,High Burden + Low Focus
+sim_student_036,14,2026-12-01,26,13,20,12,3,3,2,2,4,High Burden + Low Focus
+sim_student_037,1,2026-11-18,11,19,8,5,3,4,4,2,3,Stable
+sim_student_037,2,2026-11-19,11,19,8,5,5,4,4,4,3,Stable
+sim_student_037,3,2026-11-20,11,19,8,5,5,4,3,4,3,Stable
+sim_student_037,4,2026-11-21,11,19,8,5,3,3,4,3,3,Stable
+sim_student_037,5,2026-11-22,11,19,8,5,3,4,4,3,3,Stable
+sim_student_037,6,2026-11-23,11,19,8,5,5,4,3,3,4,Stable
+sim_student_037,7,2026-11-24,11,19,8,5,4,4,4,3,4,Stable
+sim_student_037,8,2026-11-25,11,19,8,5,4,4,3,3,3,Stable
+sim_student_037,9,2026-11-26,11,19,8,5,5,5,4,4,3,Stable
+sim_student_037,10,2026-11-27,11,19,8,5,4,4,4,3,3,Stable
+sim_student_037,11,2026-11-28,11,19,8,5,5,4,5,4,3,Stable
+sim_student_037,12,2026-11-29,11,19,8,5,5,4,3,3,3,Stable
+sim_student_037,13,2026-11-30,11,19,8,5,4,4,4,3,3,Stable
+sim_student_037,14,2026-12-01,11,19,8,5,4,4,3,3,3,Stable
+sim_student_038,1,2026-11-18,27,16,15,8,2,2,1,1,5,Under-slept + Anxious
+sim_student_038,2,2026-11-19,27,16,15,8,3,2,2,1,5,Under-slept + Anxious
+sim_student_038,3,2026-11-20,27,16,15,8,2,2,1,1,5,Under-slept + Anxious
+sim_student_038,4,2026-11-21,27,16,15,8,1,2,1,1,5,Under-slept + Anxious
+sim_student_038,5,2026-11-22,27,16,15,8,1,1,1,1,5,Under-slept + Anxious
+sim_student_038,6,2026-11-23,27,16,15,8,1,2,1,1,5,Under-slept + Anxious
+sim_student_038,7,2026-11-24,27,16,15,8,3,2,1,1,5,Under-slept + Anxious
+sim_student_038,8,2026-11-25,27,16,15,8,2,3,2,1,5,Under-slept + Anxious
+sim_student_038,9,2026-11-26,27,16,15,8,3,1,2,1,5,Under-slept + Anxious
+sim_student_038,10,2026-11-27,27,16,15,8,2,2,1,1,5,Under-slept + Anxious
+sim_student_038,11,2026-11-28,27,16,15,8,2,2,2,1,5,Under-slept + Anxious
+sim_student_038,12,2026-11-29,27,16,15,8,2,1,1,1,5,Under-slept + Anxious
+sim_student_038,13,2026-11-30,27,16,15,8,1,1,1,1,5,Under-slept + Anxious
+sim_student_038,14,2026-12-01,27,16,15,8,2,3,1,1,5,Under-slept + Anxious
+sim_student_039,1,2026-11-18,20,17,14,9,5,4,3,3,3,Exam-week Fog
+sim_student_039,2,2026-11-19,20,17,14,9,3,4,4,3,3,Exam-week Fog
+sim_student_039,3,2026-11-20,20,17,14,9,3,4,4,3,3,Exam-week Fog
+sim_student_039,4,2026-11-21,20,17,14,9,4,4,3,3,3,Exam-week Fog
+sim_student_039,5,2026-11-22,20,17,14,9,4,4,3,3,2,Stable
+sim_student_039,6,2026-11-23,20,17,14,9,4,3,3,4,2,Exam-week Fog
+sim_student_039,7,2026-11-24,20,17,14,9,4,4,4,3,3,Exam-week Fog
+sim_student_039,8,2026-11-25,20,17,14,9,2,2,4,2,4,Exam-week Fog
+sim_student_039,9,2026-11-26,20,17,14,9,2,2,3,2,4,Exam-week Fog
+sim_student_039,10,2026-11-27,20,17,14,9,3,2,2,1,5,Exam-week Fog
+sim_student_039,11,2026-11-28,20,17,14,9,2,2,2,1,5,Exam-week Fog
+sim_student_039,12,2026-11-29,20,17,14,9,2,3,2,1,5,Exam-week Fog
+sim_student_039,13,2026-11-30,20,17,14,9,2,2,1,1,5,Exam-week Fog
+sim_student_039,14,2026-12-01,20,17,14,9,2,2,1,1,5,Exam-week Fog
+sim_student_040,1,2026-11-18,24,9,17,8,2,2,1,1,4,High Burden + Low Focus
+sim_student_040,2,2026-11-19,24,9,17,8,3,2,1,1,5,High Burden + Low Focus
+sim_student_040,3,2026-11-20,24,9,17,8,3,2,1,1,5,High Burden + Low Focus
+sim_student_040,4,2026-11-21,24,9,17,8,3,2,2,1,5,High Burden + Low Focus
+sim_student_040,5,2026-11-22,24,9,17,8,4,2,2,1,4,High Burden + Low Focus
+sim_student_040,6,2026-11-23,24,9,17,8,3,2,2,2,4,High Burden + Low Focus
+sim_student_040,7,2026-11-24,24,9,17,8,3,2,2,2,4,High Burden + Low Focus
+sim_student_040,8,2026-11-25,24,9,17,8,2,2,1,1,4,High Burden + Low Focus
+sim_student_040,9,2026-11-26,24,9,17,8,3,2,2,1,5,High Burden + Low Focus
+sim_student_040,10,2026-11-27,24,9,17,8,2,3,1,1,5,High Burden + Low Focus
+sim_student_040,11,2026-11-28,24,9,17,8,2,2,1,2,4,High Burden + Low Focus
+sim_student_040,12,2026-11-29,24,9,17,8,2,2,1,1,5,High Burden + Low Focus
+sim_student_040,13,2026-11-30,24,9,17,8,3,1,1,1,4,High Burden + Low Focus
+sim_student_040,14,2026-12-01,24,9,17,8,3,1,1,1,4,High Burden + Low Focus
+sim_student_041,1,2026-11-18,15,18,10,3,4,4,4,4,3,Stable
+sim_student_041,2,2026-11-19,15,18,10,3,4,4,4,3,3,Stable
+sim_student_041,3,2026-11-20,15,18,10,3,4,4,3,3,3,Stable
+sim_student_041,4,2026-11-21,15,18,10,3,5,4,3,3,3,Stable
+sim_student_041,5,2026-11-22,15,18,10,3,3,5,4,3,3,Stable
+sim_student_041,6,2026-11-23,15,18,10,3,5,4,3,3,3,Stable
+sim_student_041,7,2026-11-24,15,18,10,3,5,4,3,4,3,Stable
+sim_student_041,8,2026-11-25,15,18,10,3,5,5,3,3,3,Stable
+sim_student_041,9,2026-11-26,15,18,10,3,4,3,3,4,3,Stable
+sim_student_041,10,2026-11-27,15,18,10,3,4,4,3,3,3,Stable
+sim_student_041,11,2026-11-28,15,18,10,3,4,5,4,2,3,Stable
+sim_student_041,12,2026-11-29,15,18,10,3,3,5,4,4,3,Stable
+sim_student_041,13,2026-11-30,15,18,10,3,5,4,4,4,3,Stable
+sim_student_041,14,2026-12-01,15,18,10,3,5,4,4,3,3,Stable
+sim_student_042,1,2026-11-18,25,13,16,9,2,1,1,1,5,Under-slept + Anxious
+sim_student_042,2,2026-11-19,25,13,16,9,2,2,2,1,5,Under-slept + Anxious
+sim_student_042,3,2026-11-20,25,13,16,9,2,1,1,1,5,Under-slept + Anxious
+sim_student_042,4,2026-11-21,25,13,16,9,1,2,1,1,5,Under-slept + Anxious
+sim_student_042,5,2026-11-22,25,13,16,9,1,1,1,1,5,Under-slept + Anxious
+sim_student_042,6,2026-11-23,25,13,16,9,1,1,1,1,5,Under-slept + Anxious
+sim_student_042,7,2026-11-24,25,13,16,9,2,2,1,1,5,Under-slept + Anxious
+sim_student_042,8,2026-11-25,25,13,16,9,3,2,1,1,5,Under-slept + Anxious
+sim_student_042,9,2026-11-26,25,13,16,9,2,3,1,1,5,Under-slept + Anxious
+sim_student_042,10,2026-11-27,25,13,16,9,3,2,2,1,5,Under-slept + Anxious
+sim_student_042,11,2026-11-28,25,13,16,9,2,1,1,1,5,Under-slept + Anxious
+sim_student_042,12,2026-11-29,25,13,16,9,2,1,1,1,5,Under-slept + Anxious
+sim_student_042,13,2026-11-30,25,13,16,9,1,2,1,1,5,Under-slept + Anxious
+sim_student_042,14,2026-12-01,25,13,16,9,3,2,1,1,5,Under-slept + Anxious
+sim_student_043,1,2026-11-18,24,13,11,6,3,3,3,2,3,Exam-week Fog
+sim_student_043,2,2026-11-19,24,13,11,6,4,3,3,3,3,Exam-week Fog
+sim_student_043,3,2026-11-20,24,13,11,6,4,4,3,3,3,Exam-week Fog
+sim_student_043,4,2026-11-21,24,13,11,6,3,4,3,3,3,Exam-week Fog
+sim_student_043,5,2026-11-22,24,13,11,6,4,3,3,3,3,Exam-week Fog
+sim_student_043,6,2026-11-23,24,13,11,6,4,4,3,3,3,Exam-week Fog
+sim_student_043,7,2026-11-24,24,13,11,6,3,3,3,3,3,Exam-week Fog
+sim_student_043,8,2026-11-25,24,13,11,6,2,3,3,1,5,Exam-week Fog
+sim_student_043,9,2026-11-26,24,13,11,6,2,2,2,1,5,Exam-week Fog
+sim_student_043,10,2026-11-27,24,13,11,6,2,3,2,1,5,Exam-week Fog
+sim_student_043,11,2026-11-28,24,13,11,6,3,2,2,1,4,Exam-week Fog
+sim_student_043,12,2026-11-29,24,13,11,6,3,2,1,1,5,Exam-week Fog
+sim_student_043,13,2026-11-30,24,13,11,6,2,3,1,1,4,Exam-week Fog
+sim_student_043,14,2026-12-01,24,13,11,6,3,3,2,1,5,Exam-week Fog
+sim_student_044,1,2026-11-18,29,9,20,10,3,2,2,1,4,High Burden + Low Focus
+sim_student_044,2,2026-11-19,29,9,20,10,2,3,2,1,5,High Burden + Low Focus
+sim_student_044,3,2026-11-20,29,9,20,10,3,2,1,1,4,High Burden + Low Focus
+sim_student_044,4,2026-11-21,29,9,20,10,3,3,2,1,5,High Burden + Low Focus
+sim_student_044,5,2026-11-22,29,9,20,10,2,2,1,1,4,High Burden + Low Focus
+sim_student_044,6,2026-11-23,29,9,20,10,3,3,1,1,5,High Burden + Low Focus
+sim_student_044,7,2026-11-24,29,9,20,10,3,3,1,1,5,High Burden + Low Focus
+sim_student_044,8,2026-11-25,29,9,20,10,2,2,1,1,4,High Burden + Low Focus
+sim_student_044,9,2026-11-26,29,9,20,10,3,3,1,1,5,High Burden + Low Focus
+sim_student_044,10,2026-11-27,29,9,20,10,4,2,1,1,4,High Burden + Low Focus
+sim_student_044,11,2026-11-28,29,9,20,10,3,2,2,2,4,High Burden + Low Focus
+sim_student_044,12,2026-11-29,29,9,20,10,2,3,1,1,4,High Burden + Low Focus
+sim_student_044,13,2026-11-30,29,9,20,10,4,2,1,1,4,High Burden + Low Focus
+sim_student_044,14,2026-12-01,29,9,20,10,3,3,2,1,4,High Burden + Low Focus
+sim_student_045,1,2026-11-18,17,20,10,5,3,4,4,3,3,Stable
+sim_student_045,2,2026-11-19,17,20,10,5,4,4,3,3,3,Stable
+sim_student_045,3,2026-11-20,17,20,10,5,4,4,3,3,2,Stable
+sim_student_045,4,2026-11-21,17,20,10,5,4,4,3,3,2,Stable
+sim_student_045,5,2026-11-22,17,20,10,5,4,3,3,3,2,Stable
+sim_student_045,6,2026-11-23,17,20,10,5,3,4,4,3,2,Stable
+sim_student_045,7,2026-11-24,17,20,10,5,5,4,3,3,3,Stable
+sim_student_045,8,2026-11-25,17,20,10,5,5,4,3,3,3,Stable
+sim_student_045,9,2026-11-26,17,20,10,5,5,4,4,4,3,Stable
+sim_student_045,10,2026-11-27,17,20,10,5,3,5,4,4,2,Stable
+sim_student_045,11,2026-11-28,17,20,10,5,5,5,5,3,3,Stable
+sim_student_045,12,2026-11-29,17,20,10,5,3,4,4,3,3,Stable
+sim_student_045,13,2026-11-30,17,20,10,5,4,3,4,3,4,Stable
+sim_student_045,14,2026-12-01,17,20,10,5,4,4,4,3,4,Stable
+sim_student_046,1,2026-11-18,24,12,14,12,3,2,2,2,4,Under-slept + Anxious
+sim_student_046,2,2026-11-19,24,12,14,12,3,2,1,1,5,Under-slept + Anxious
+sim_student_046,3,2026-11-20,24,12,14,12,2,2,1,1,5,Under-slept + Anxious
+sim_student_046,4,2026-11-21,24,12,14,12,2,1,2,1,5,Under-slept + Anxious
+sim_student_046,5,2026-11-22,24,12,14,12,2,1,1,1,5,Under-slept + Anxious
+sim_student_046,6,2026-11-23,24,12,14,12,2,1,1,1,5,Under-slept + Anxious
+sim_student_046,7,2026-11-24,24,12,14,12,3,2,1,1,5,Under-slept + Anxious
+sim_student_046,8,2026-11-25,24,12,14,12,2,3,1,1,5,Under-slept + Anxious
+sim_student_046,9,2026-11-26,24,12,14,12,3,3,2,1,5,Under-slept + Anxious
+sim_student_046,10,2026-11-27,24,12,14,12,2,1,2,1,5,Under-slept + Anxious
+sim_student_046,11,2026-11-28,24,12,14,12,1,2,1,1,5,Under-slept + Anxious
+sim_student_046,12,2026-11-29,24,12,14,12,2,2,1,1,5,Under-slept + Anxious
+sim_student_046,13,2026-11-30,24,12,14,12,2,2,1,1,5,Under-slept + Anxious
+sim_student_046,14,2026-12-01,24,12,14,12,3,2,2,1,5,Under-slept + Anxious
+sim_student_047,1,2026-11-18,24,18,13,8,3,3,3,2,4,Exam-week Fog
+sim_student_047,2,2026-11-19,24,18,13,8,3,4,3,3,3,Exam-week Fog
+sim_student_047,3,2026-11-20,24,18,13,8,4,4,3,3,4,Exam-week Fog
+sim_student_047,4,2026-11-21,24,18,13,8,4,3,3,3,4,Exam-week Fog
+sim_student_047,5,2026-11-22,24,18,13,8,3,3,3,3,3,Exam-week Fog
+sim_student_047,6,2026-11-23,24,18,13,8,4,3,2,3,3,Exam-week Fog
+sim_student_047,7,2026-11-24,24,18,13,8,4,4,2,3,3,Exam-week Fog
+sim_student_047,8,2026-11-25,24,18,13,8,2,2,2,2,4,Exam-week Fog
+sim_student_047,9,2026-11-26,24,18,13,8,3,2,2,1,3,Exam-week Fog
+sim_student_047,10,2026-11-27,24,18,13,8,2,2,2,1,5,Exam-week Fog
+sim_student_047,11,2026-11-28,24,18,13,8,2,2,2,1,5,Exam-week Fog
+sim_student_047,12,2026-11-29,24,18,13,8,2,2,1,1,5,Exam-week Fog
+sim_student_047,13,2026-11-30,24,18,13,8,1,2,1,1,5,Exam-week Fog
+sim_student_047,14,2026-12-01,24,18,13,8,2,2,1,1,5,Exam-week Fog
+sim_student_048,1,2026-11-18,26,11,17,11,3,3,2,1,3,High Burden + Low Focus
+sim_student_048,2,2026-11-19,26,11,17,11,2,2,1,1,4,High Burden + Low Focus
+sim_student_048,3,2026-11-20,26,11,17,11,3,3,1,1,4,High Burden + Low Focus
+sim_student_048,4,2026-11-21,26,11,17,11,2,3,1,1,4,High Burden + Low Focus
+sim_student_048,5,2026-11-22,26,11,17,11,2,2,1,1,5,High Burden + Low Focus
+sim_student_048,6,2026-11-23,26,11,17,11,3,1,1,1,5,High Burden + Low Focus
+sim_student_048,7,2026-11-24,26,11,17,11,2,2,1,1,5,High Burden + Low Focus
+sim_student_048,8,2026-11-25,26,11,17,11,3,2,1,1,5,High Burden + Low Focus
+sim_student_048,9,2026-11-26,26,11,17,11,4,3,2,2,4,High Burden + Low Focus
+sim_student_048,10,2026-11-27,26,11,17,11,3,2,2,2,4,High Burden + Low Focus
+sim_student_048,11,2026-11-28,26,11,17,11,2,3,1,1,4,High Burden + Low Focus
+sim_student_048,12,2026-11-29,26,11,17,11,4,3,2,1,4,High Burden + Low Focus
+sim_student_048,13,2026-11-30,26,11,17,11,3,2,2,1,4,High Burden + Low Focus
+sim_student_048,14,2026-12-01,26,11,17,11,3,2,2,1,5,High Burden + Low Focus
+sim_student_049,1,2026-11-18,14,18,10,4,4,4,4,3,3,Stable
+sim_student_049,2,2026-11-19,14,18,10,4,3,3,3,4,3,Stable
+sim_student_049,3,2026-11-20,14,18,10,4,5,3,4,3,3,Stable
+sim_student_049,4,2026-11-21,14,18,10,4,4,5,4,4,2,Stable
+sim_student_049,5,2026-11-22,14,18,10,4,3,4,4,3,3,Stable
+sim_student_049,6,2026-11-23,14,18,10,4,4,5,5,4,3,Stable
+sim_student_049,7,2026-11-24,14,18,10,4,4,4,4,3,3,Stable
+sim_student_049,8,2026-11-25,14,18,10,4,3,4,4,3,4,Stable
+sim_student_049,9,2026-11-26,14,18,10,4,5,5,4,3,3,Stable
+sim_student_049,10,2026-11-27,14,18,10,4,5,4,3,4,3,Stable
+sim_student_049,11,2026-11-28,14,18,10,4,4,4,4,4,3,Stable
+sim_student_049,12,2026-11-29,14,18,10,4,3,4,4,3,3,Stable
+sim_student_049,13,2026-11-30,14,18,10,4,4,4,4,3,3,Stable
+sim_student_049,14,2026-12-01,14,18,10,4,4,4,3,4,3,Stable
+sim_student_050,1,2026-11-18,23,15,15,9,2,2,2,2,5,Under-slept + Anxious
+sim_student_050,2,2026-11-19,23,15,15,9,3,2,1,1,5,Under-slept + Anxious
+sim_student_050,3,2026-11-20,23,15,15,9,2,1,1,1,5,Under-slept + Anxious
+sim_student_050,4,2026-11-21,23,15,15,9,2,1,1,1,5,Under-slept + Anxious
+sim_student_050,5,2026-11-22,23,15,15,9,1,2,1,1,5,Under-slept + Anxious
+sim_student_050,6,2026-11-23,23,15,15,9,1,2,1,1,5,Under-slept + Anxious
+sim_student_050,7,2026-11-24,23,15,15,9,3,2,1,1,5,Under-slept + Anxious
+sim_student_050,8,2026-11-25,23,15,15,9,2,3,2,1,5,Under-slept + Anxious
+sim_student_050,9,2026-11-26,23,15,15,9,3,3,2,2,5,Under-slept + Anxious
+sim_student_050,10,2026-11-27,23,15,15,9,1,1,1,1,5,Under-slept + Anxious
+sim_student_050,11,2026-11-28,23,15,15,9,2,1,1,1,5,Under-slept + Anxious
+sim_student_050,12,2026-11-29,23,15,15,9,1,2,1,1,5,Under-slept + Anxious
+sim_student_050,13,2026-11-30,23,15,15,9,1,1,1,1,5,Under-slept + Anxious
+sim_student_050,14,2026-12-01,23,15,15,9,3,2,2,1,5,Under-slept + Anxious

@@ -1,0 +1,27 @@
+# Core Web & Validation (Python 3.13.2 locked)
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+pydantic==2.10.6
+pydantic-settings==2.8.1
+email-validator==2.2.0
+
+# Database & Migrations (PostgreSQL 17 + Psycopg v3)
+sqlalchemy==2.0.39
+alembic==1.15.1
+psycopg[binary]==3.2.6
+
+# Authentication
+firebase-admin==6.7.0
+
+# AI / ML & Document Pipeline
+numpy==2.2.4
+pandas==2.2.3
+scikit-learn==1.6.1
+xgboost==3.0.0
+shap==0.54.1
+PyMuPDF==1.25.5
+
+# Testing & HTTP Client
+pytest==8.3.5
+httpx==0.28.1
+python-dotenv==1.0.1

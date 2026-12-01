@@ -1,0 +1,11 @@
+{
+  "name": "Cognitive Focus & Wellness Companion",
+  "short_name": "Focus Companion",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F5F9F8",
+  "theme_color": "#2A7B76",
+  "description": "Student cognitive focus and wellness self-management companion.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}
